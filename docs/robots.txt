@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devricardorodrigues.github.io/fatum-betula-ptbr/sitemap.xml
