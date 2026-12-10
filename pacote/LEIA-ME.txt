@@ -1,0 +1,45 @@
+FATUM BETULA - TRADUÇÃO PT-BR (não oficial)
+============================================
+
+Tradução feita à mão de todos os textos do jogo: falas, inspeções, finais,
+créditos, menus, nomes de líquidos, nomes das fases nos saves e as imagens
+com texto (título, aviso, opções, pausa, salvar/carregar, carregando).
+
+Não usa BepInEx nem nenhum outro mod: a tradução é aplicada direto nos
+arquivos do jogo, com backup dos originais.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Extraia esta pasta em qualquer lugar.
+3. Dê dois cliques em "Instalar.bat".
+   - O instalador acha o jogo da Steam sozinho. Se não achar, ele pede a
+     pasta (a que tem o "Fatum Betula.exe").
+   - Se o Windows mostrar "O Windows protegeu o computador", clique em
+     "Mais informações" e depois em "Executar assim mesmo".
+4. Abra o jogo normalmente pela Steam.
+
+COMO DESINSTALAR
+- Dê dois cliques em "Desinstalar.bat". O jogo volta exatamente ao original.
+- Ou, na Steam: botão direito no jogo > Propriedades > Arquivos instalados >
+  "Verificar integridade dos arquivos".
+
+SEGURANÇA
+- Antes de alterar qualquer coisa, o instalador confere se o seu jogo é
+  exatamente a versão traduzida. Se o jogo tiver sido atualizado, ele avisa
+  e não mexe em nada.
+- Os originais ficam em "Fatum Betula_Data\PTBR_backup" até você desinstalar.
+- A lógica do jogo (combinações de líquidos, finais, saves) não foi alterada:
+  os textos são traduzidos só na hora de aparecer na tela.
+- Saves feitos com ou sem a tradução funcionam nos dois.
+
+OBSERVAÇÕES
+- Funciona na versão em inglês da Steam ("Fatum Betula.exe"), que é a que a
+  Steam abre por padrão.
+- Os vídeos dos finais não têm texto traduzível.
+- Requer Windows 10 ou 11 (usa o .NET Framework 4.8, que já vem no Windows).
+
+CRÉDITOS
+- Jogo: Fatum Betula, de Bryce Bucher. Todos os direitos do jogo pertencem
+  ao autor. Este pacote não contém os arquivos do jogo, só as alterações.
+- Tradução e instalador: comunidade, com ajuda do Claude (Anthropic).
+- dnlib (licença MIT, veja LICENSE-dnlib.txt), usado pelo instalador.
