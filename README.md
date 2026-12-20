@@ -117,7 +117,6 @@ Também agradeço:
 - ao [dnlib](https://github.com/0xd4d/dnlib) (MIT), usado pelo instalador;
 - ao [UnityPy](https://github.com/K0lb3/UnityPy), usado nas ferramentas de imagem.
 
-Tradução e ferramentas feitas com a ajuda do Claude Code (Anthropic).
 
 ## ⚖️ Aviso legal
 
